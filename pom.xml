@@ -8,6 +8,13 @@
     <artifactId>HomeWorkApiRmiClient</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
@@ -18,6 +25,11 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>1.18.30</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.gig74</groupId>
+            <artifactId>HomeWorkApiRmiDependency</artifactId>
+            <version>4da81c2e09</version>
         </dependency>
     </dependencies>
 </project>
