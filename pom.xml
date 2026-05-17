@@ -29,7 +29,7 @@
         <dependency>
             <groupId>com.github.gig74</groupId>
             <artifactId>HomeWorkApiRmiDependency</artifactId>
-            <version>4da81c2e09</version>
+            <version>e55e48a811</version>
         </dependency>
     </dependencies>
 </project>

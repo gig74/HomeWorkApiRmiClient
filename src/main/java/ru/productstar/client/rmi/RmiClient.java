@@ -11,7 +11,7 @@ public class RmiClient {
     public static void main(String[] args) {
         try {
             Registry registry = LocateRegistry.getRegistry("localhost", 1099);
-            BookServiceRmi bookService = (BookServiceRmi) registry.lookup("BookRemoteService");
+            BookServiceRmi bookService = (BookServiceRmi) registry.lookup("BookServiceRmi");
 
             // Пример использования RMI сервиса
             List<BookRmi> books = bookService.getAllBooks();
